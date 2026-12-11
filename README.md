@@ -1,10 +1,14 @@
 # 🚗 MESSEJANA PNEUS
 
+
 <p align="center">
-  <img src="COLE_AQUI_O_ENDERECO_DA_IMAGEM"
-       alt="Fachada da Messejana Pneus"
-       width="100%">
+  <img
+    src="./Fachada%20da%20Messejana%20Pneus%20com%20Pilhas%20de%20Pneus.png"
+    alt="Fachada da Messejana Pneus"
+    width="100%"
+  >
 </p>
+
 
 ### Bem-vindo à Messejana Pneus!
 
