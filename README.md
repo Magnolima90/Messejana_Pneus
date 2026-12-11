@@ -1,33 +1,28 @@
-# 🚗 Messejana Pneus
+# 🚗 MESSEJANA PNEUS
 
-![Messejana Pneus](img/capa.png)
+<p align="center">
+  <img src="img/fachada-messejana-pneus.webp" alt="Fachada da Messejana Pneus" width="100%">
+</p>
 
-Bem-vindo ao repositório oficial do projeto **Messejana Pneus**!
+### Bem-vindo à Messejana Pneus!
 
-Este projeto tem como objetivo apresentar a empresa, seus produtos e serviços, proporcionando aos visitantes uma experiência simples, moderna e intuitiva.
+A Messejana Pneus oferece soluções em pneus e atendimento para quem busca qualidade e confiança.
 
-## 🛠️ Tecnologias utilizadas
+### 🛞 Nossos serviços
+- Venda de pneus.
+- Atendimento ao cliente.
+- Soluções para veículos.
+- Variedade de marcas e modelos.
 
+### 💻 Tecnologias utilizadas
 - HTML5
 - CSS3
 - JavaScript
 
-## 📌 Funcionalidades
+### 🌐 Acesse nosso site
 
-- Apresentação da empresa.
-- Divulgação de produtos e serviços.
-- Informações de contato.
-- Links de atendimento pelo WhatsApp.
-- Layout adaptado para diferentes dispositivos.
-
-## 🌐 Acesse o projeto
-
-[Visitar Messejana Pneus](https://dist-magno-coi.vercel.app/)
-
-## 📷 Imagens do projeto
-
-As imagens do projeto estão disponíveis na pasta `img`.
+[**Visitar Messejana Pneus**](https://dist-magno-coi.vercel.app/)
 
 ---
 
-Desenvolvido para apresentar a Messejana Pneus na web.
+**Messejana Pneus** – Qualidade e confiança para você e seu veículo!
