@@ -1,7 +1,9 @@
 # 🚗 MESSEJANA PNEUS
 
 <p align="center">
-  <img src="img/fachada-messejana-pneus.webp" alt="Fachada da Messejana Pneus" width="100%">
+  <img src="img/fachada-messejana-pneus.png"
+       alt="Messejana Pneus"
+       width="100%">
 </p>
 
 ### Bem-vindo à Messejana Pneus!
