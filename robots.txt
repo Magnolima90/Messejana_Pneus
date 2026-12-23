@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://messejana-pneus.vercel.app/sitemap.xml
