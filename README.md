@@ -27,7 +27,7 @@ A Messejana Pneus oferece soluções em pneus e atendimento para quem busca qual
 
 ### 🌐 Acesse nosso site
 
-[**Visitar Messejana Pneus**](https://dist-magno-coi.vercel.app/)
+[**Visitar Messejana Pneus**](https://messejana-pneus.vercel.app)
 
 ---
 
