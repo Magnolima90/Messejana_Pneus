@@ -10,6 +10,7 @@
   <link rel="canonical" href="https://messejana-pneus.vercel.app/">
   <meta property="og:url" content="https://messejana-pneus.vercel.app/">
 
+<link rel="preload" as="image" href="img/atila-hero-2.webp" fetchpriority="high">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%230b0b0c'/%3E%3Ccircle cx='20' cy='20' r='15' fill='none' stroke='%23e11d2e' stroke-width='4'/%3E%3Ccircle cx='20' cy='20' r='5' fill='%23e11d2e'/%3E%3C/svg%3E">
 
 <!-- Open Graph: gera a prévia (foto, título, descrição) quando o link é compartilhado no WhatsApp/Instagram.
@@ -394,15 +395,65 @@
   }
   @media (prefers-reduced-motion: reduce){ .floating-wa-icon::before{animation:none;} }
   @media (max-width:720px){ .floating-wa{display:none;} }
+
+  /* ---------- melhoria visual 2026-12-27 ---------- */
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} }
+  section[id]{scroll-margin-top:76px;}
+  .skip-link{position:absolute; left:-999px; top:0; background:#fff; color:#111; padding:.7rem 1rem; z-index:99; border-radius:0 0 .5rem 0; font-weight:700;}
+  .skip-link:focus{left:0;}
+  .header-nav{display:flex; gap:1.3rem; font-size:.88rem; font-weight:600;}
+  .header-nav a{text-decoration:none; color:var(--text-onink-dim);}
+  .header-nav a:hover,.header-nav a:focus-visible{color:#fff;}
+  @media (max-width:860px){ .header-nav{display:none;} }
+  .open-status{display:inline-flex; align-items:center; gap:.4rem; margin-top:.35rem; font-size:.78rem; font-weight:700;}
+  .open-status::before{content:""; width:.55rem; height:.55rem; border-radius:50%; background:var(--whatsapp);}
+  .open-status.closed::before{background:var(--red);}
+  .price-info .from::after{content:"Montagem e balanceamento grátis"; display:block; margin-top:.45rem; font-size:.68rem; font-weight:800; letter-spacing:.04em; text-transform:uppercase; color:var(--whatsapp-deep);}
+  .quote-grid{display:grid; grid-template-columns:1fr 1fr; gap:2.5rem; align-items:start;}
+  @media (max-width:860px){ .quote-grid{grid-template-columns:1fr;} }
+  .steps{list-style:none; display:grid; gap:1.1rem; margin-top:1.8rem;}
+  .steps li{display:flex; gap:1rem; align-items:flex-start; font-size:.95rem; color:var(--text-onpaper-dim);}
+  .steps b{flex:none; width:2.1rem; height:2.1rem; border-radius:50%; background:var(--red); color:#fff; display:grid; place-items:center; font-family:var(--font-display); font-size:.95rem;}
+  .steps strong{color:var(--text-onpaper);}
+  .measure-help{display:flex; flex-wrap:wrap; align-items:center; gap:.6rem; margin-top:1.8rem; padding:1rem 1.2rem; background:var(--paper); border:1px solid var(--line-light); border-radius:.8rem; font-size:.85rem; color:var(--text-onpaper-dim);}
+  .measure-help strong{font-family:var(--font-display); font-size:1.15rem; color:var(--red); margin-right:.3rem;}
+  .measure-help .sep{font-family:var(--font-display); color:var(--steel);}
+  .quote-form{background:var(--ink); color:var(--text-onink); border-radius:1rem; padding:1.6rem; display:grid; gap:1rem; box-shadow:0 26px 48px -22px rgba(0,0,0,.55);}
+  .quote-form label{display:grid; gap:.4rem; font-size:.82rem; font-weight:700; letter-spacing:.03em;}
+  .quote-form input,.quote-form select{width:100%; padding:.85rem 1rem; border-radius:.6rem; border:1px solid var(--line-dark); background:var(--surface); color:#fff; font:inherit; font-size:1rem;}
+  .quote-form input:focus-visible,.quote-form select:focus-visible{outline:2px solid var(--whatsapp); outline-offset:1px; border-color:var(--whatsapp);}
+  .form-row{display:grid; grid-template-columns:1fr 1fr; gap:1rem;}
+  @media (max-width:480px){ .form-row{grid-template-columns:1fr;} }
+  .form-help{font-size:.78rem; color:var(--text-onink-dim);}
+  .chips{display:flex; flex-wrap:wrap; gap:.5rem;}
+  .chip{padding:.5rem .9rem; border-radius:999px; border:1px solid var(--line-dark); background:transparent; color:var(--text-onink); font:inherit; font-size:.85rem; font-weight:700; cursor:pointer;}
+  .chip:hover,.chip:focus-visible{border-color:var(--red); color:#fff; outline:none;}
+  .chip[aria-pressed="true"]{background:var(--red); border-color:var(--red); color:#fff;}
+  .quote-submit{width:100%; justify-content:center; font-size:1rem; padding:1rem;}
+  .faq-item summary:focus-visible{outline:2px solid var(--red); outline-offset:3px;}
+  .sticky-cta{gap:.6rem;}
+  @media (max-width:720px){ .sticky-cta{display:flex;} .sticky-cta .btn{width:auto;} .sticky-cta .btn-wa{flex:1; justify-content:center;} .sticky-quote{justify-content:center;} }
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Qual a diferença entre pneu novo e remold?","acceptedAnswer":{"@type":"Answer","text":"O pneu novo sai de fábrica; o remold é recauchutado, com renovação da banda de rodagem. Custo menor, vida útil menor."}},
+{"@type":"Question","name":"Vocês parcelam?","acceptedAnswer":{"@type":"Answer","text":"Sim, à vista e cartão. As condições de parcelamento são combinadas direto no WhatsApp."}},
+{"@type":"Question","name":"Como peço um orçamento?","acceptedAnswer":{"@type":"Answer","text":"Mande a medida do pneu, por exemplo 195/55 R15, no WhatsApp ou pelo orçamento rápido do site."}},
+{"@type":"Question","name":"A montagem e o balanceamento são grátis?","acceptedAnswer":{"@type":"Answer","text":"Sim: na compra do pneu, montagem, balanceamento e bicos são grátis na loja."}}
+]}
+</script>
+<!-- melhoria-visual-2026-12-27: versao de preview para aprovacao do cliente -->
 </head>
 <body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
 <header>
   <div class="header-inner">
     <div class="logo">
       <span class="logo-text"><b>MESSEJANA</b> PNEUS<small>Fortaleza · CE</small></span>
     </div>
+    <nav class="header-nav" aria-label="Seções do site"><a href="#orcamento">Orçamento</a><a href="#pneus">Pneus</a><a href="#servicos">Serviços</a><a href="#local">Localização</a></nav>
     <div class="header-actions">
       <a class="icon-btn" href="https://www.instagram.com/atilasilva0/" target="_blank" rel="noopener" aria-label="Instagram do Atila">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg>
@@ -415,6 +466,7 @@
   </div>
 </header>
 
+<main id="conteudo">
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
@@ -426,18 +478,18 @@
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.6 14.3c-.2.6-1.3 1.2-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-5-4.3-5.1-4.5-.2-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5.2.6.8 2 .9 2.1.1.2.1.4 0 .6-.1.2-.2.3-.3.5-.2.2-.3.3-.5.5-.2.2-.3.4-.1.7.2.3.8 1.3 1.8 2.1 1.2 1.1 2.2 1.4 2.6 1.6.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.7.8.2.1.4.2.4.3.1.2.1.7-.1 1.3Z"/></svg>
           Chamar no WhatsApp
         </a>
-        <a class="btn btn-ghost" href="#pneus">Ver preços dos pneus</a>
+        <a class="btn btn-ghost" href="#orcamento">Pedir orçamento pela medida</a>
       </div>
       <div class="hero-attendant">
         <div class="avatar">AS</div>
         <div class="who">
           <b>Atendimento com Atila</b>
-          <span>Vendedor de pneus · @atilasilva0</span>
+          <span>Vendedor de pneus · @atilasilva0</span><span class="open-status" id="open-status" hidden></span>
         </div>
       </div>
     </div>
     <div class="hero-visual">
-      <div class="hero-photo"><img src="img/atila-hero-2.webp" alt="Atila, da Messejana Pneus" style="object-position:center 20%"></div>
+      <div class="hero-photo"><img src="img/atila-hero-2.webp" alt="Atila, vendedor da Messejana Pneus, na loja em Fortaleza" fetchpriority="high" decoding="async" style="object-position:center 20%"></div>
     </div>
   </div>
 </section>
@@ -447,6 +499,73 @@
     <div class="fact"><b>Nacional, importado e remold</b><span>Carro e moto, do aro 13 ao 20</span></div>
     <div class="fact"><b>Montagem, balanceamento e bicos</b><span>Grátis na compra do pneu</span></div>
     <div class="fact"><b>Seg–sex 8h–17h30 · Sáb 8h–13h</b><span>Estrada Barão de Aquiraz, 587 — Messejana</span></div>
+  </div>
+</section>
+
+
+<section class="band band-white" id="orcamento">
+  <div class="wrap quote-grid">
+    <div>
+      <div class="eyebrow">Orçamento rápido</div>
+      <h2>Qual pneu você procura?</h2>
+      <p class="dim" style="max-width:48ch">Preencha em 20 segundos e a mensagem chega pronta no WhatsApp do Atila, com a medida certa. Sem cadastro e sem compromisso.</p>
+      <ol class="steps">
+        <li><b>1</b><span><strong>Você manda a medida</strong><br>Está na lateral do pneu: ex. 195/55 R15.</span></li>
+        <li><b>2</b><span><strong>O Atila confirma preço e estoque</strong><br>Direto com quem te atende na loja.</span></li>
+        <li><b>3</b><span><strong>Você sai rodando</strong><br>Montagem, balanceamento e bicos grátis na compra.</span></li>
+      </ol>
+      <div class="measure-help" aria-label="Como ler a medida do pneu">
+        <span><strong>195</strong> largura</span><span class="sep">/</span>
+        <span><strong>55</strong> perfil</span><span class="sep">R</span>
+        <span><strong>15</strong> aro</span>
+      </div>
+    </div>
+    <form class="quote-form" id="quote-form">
+      <label>Seu nome
+        <input name="nome" type="text" autocomplete="name" placeholder="Ex.: Carlos">
+      </label>
+      <label>Medida do pneu *
+        <input name="medida" type="text" required inputmode="text" list="medidas" placeholder="Ex.: 195/55 R15" aria-describedby="medida-ajuda">
+      </label>
+      <datalist id="medidas">
+        <option value="195/55 R15"></option>
+        <option value="185/65 R15"></option>
+        <option value="205/70 R15"></option>
+        <option value="LT235/75 R15"></option>
+        <option value="265/60 R18"></option>
+      </datalist>
+      <p class="form-help" id="medida-ajuda">Não sabe a medida? Toque no aro do seu carro:</p>
+      <div class="chips" role="group" aria-label="Escolher pelo aro">
+        <button type="button" class="chip" data-aro="13">Aro 13</button>
+        <button type="button" class="chip" data-aro="14">Aro 14</button>
+        <button type="button" class="chip" data-aro="15">Aro 15</button>
+        <button type="button" class="chip" data-aro="16">Aro 16</button>
+        <button type="button" class="chip" data-aro="17">Aro 17</button>
+        <button type="button" class="chip" data-aro="18">Aro 18</button>
+        <button type="button" class="chip" data-aro="20">Aro 20</button>
+      </div>
+      <div class="form-row">
+        <label>Tipo
+          <select name="tipo">
+            <option>Novo nacional</option>
+            <option>Importado</option>
+            <option>Remold</option>
+            <option>Moto</option>
+            <option>Não sei — quero ajuda</option>
+          </select>
+        </label>
+        <label>Quantidade
+          <select name="qtd">
+            <option>1 pneu</option>
+            <option selected>2 pneus</option>
+            <option>4 pneus</option>
+            <option>Jogo completo</option>
+          </select>
+        </label>
+      </div>
+      <button class="btn btn-wa quote-submit" type="submit">Receber orçamento no WhatsApp</button>
+      <p class="form-help">Seg–sex 8h–17h30 · Sáb 8h–13h · Estrada Barão de Aquiraz, 587 — Messejana</p>
+    </form>
   </div>
 </section>
 
@@ -564,7 +683,7 @@
 <section class="band band-white about">
   <div class="wrap about-grid">
     <div class="about-photo">
-      <video autoplay muted loop playsinline controls preload="metadata" poster="img/atila.webp" aria-label="Vídeo de Atila, vendedor da Messejana Pneus">
+      <video muted loop playsinline controls preload="none" poster="img/atila.webp" aria-label="Vídeo de Atila, vendedor da Messejana Pneus">
         <source src="video/messejana-pneus.mp4" type="video/mp4">
         <img loading="lazy" decoding="async" src="img/atila.webp" alt="Atila, vendedor da Messejana Pneus">
       </video>
@@ -582,7 +701,7 @@
   </div>
 </section>
 
-<section class="band band-surface">
+<section class="band band-surface" id="servicos">
   <div class="wrap">
     <div class="eyebrow">Na loja</div>
     <h2>Nossos serviços</h2>
@@ -626,6 +745,14 @@
     <details class="faq-item">
       <summary>Vocês parcelam?</summary>
       <p>Sim, aceitamos à vista e cartão. As condições de parcelamento são combinadas direto com o Atila no WhatsApp.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Como peço um orçamento?</summary>
+      <p>É só mandar a medida do pneu (ex.: 195/55 R15) no WhatsApp ou preencher o orçamento rápido aqui no site. O Atila confirma o valor atualizado e a disponibilidade.</p>
+    </details>
+    <details class="faq-item">
+      <summary>A montagem e o balanceamento são grátis mesmo?</summary>
+      <p>Sim: na compra do pneu, montagem, balanceamento e bicos são grátis aqui na loja.</p>
     </details>
     <details class="faq-item">
       <summary>Qual a garantia dos pneus?</summary>
@@ -678,6 +805,7 @@
   </div>
 </section>
 
+</main>
 <footer>
   <div class="wrap foot-grid">
     <div class="logo">
@@ -693,6 +821,7 @@
 </footer>
 
 <div class="sticky-cta">
+  <a class="btn btn-ghost sticky-quote" href="#orcamento">Orçamento</a>
   <a class="btn btn-wa wa-cta" data-msg="Olá, Atila! Vim pelo site da Messejana Pneus e quero saber mais." href="https://wa.me/5585986807635?text=Ol%C3%A1%2C%20Atila%21%20Vim%20pelo%20site%20da%20Messejana%20Pneus%20e%20quero%20saber%20mais." target="_blank" rel="noopener">
     <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.6 14.3c-.2.6-1.3 1.2-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-5-4.3-5.1-4.5-.2-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5.2.6.8 2 .9 2.1.1.2.1.4 0 .6-.1.2-.2.3-.3.5-.2.2-.3.3-.5.5-.2.2-.3.4-.1.7.2.3.8 1.3 1.8 2.1 1.2 1.1 2.2 1.4 2.6 1.6.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.7.8.2.1.4.2.4.3.1.2.1.7-.1 1.3Z"/></svg>
     Chamar no WhatsApp
@@ -752,6 +881,42 @@
       var mid = cards[Math.floor(cards.length / 2)];
       if(mid){ track.scrollLeft = mid.offsetLeft - (track.clientWidth - mid.clientWidth) / 2; }
       updateActive();
+    });
+  })();
+
+  /* melhoria 2026-12-27: status aberto/fechado + orcamento rapido */
+  (function(){
+    var el = document.getElementById("open-status");
+    if(el){
+      try{
+        var now = new Date(new Date().toLocaleString("en-US",{timeZone:"America/Fortaleza"}));
+        var d = now.getDay(), mins = now.getHours()*60 + now.getMinutes();
+        var open = (d>=1 && d<=5 && mins>=480 && mins<1050) || (d===6 && mins>=480 && mins<780);
+        el.textContent = open ? "Aberto agora · fecha " + (d===6 ? "13h" : "17h30") : "Fechado agora · seg–sex 8h–17h30, sáb 8h–13h";
+        el.classList.toggle("closed", !open);
+        el.hidden = false;
+      }catch(e){}
+    }
+    var form = document.getElementById("quote-form");
+    if(!form) return;
+    var medida = form.querySelector('[name="medida"]');
+    form.querySelectorAll(".chip").forEach(function(chip){
+      chip.setAttribute("aria-pressed","false");
+      chip.addEventListener("click", function(){
+        form.querySelectorAll(".chip").forEach(function(c){ c.setAttribute("aria-pressed","false"); });
+        chip.setAttribute("aria-pressed","true");
+        medida.value = "Aro " + chip.getAttribute("data-aro") + " (não sei a medida completa)";
+        medida.focus();
+      });
+    });
+    form.addEventListener("submit", function(ev){
+      ev.preventDefault();
+      var nome = form.querySelector('[name="nome"]').value.trim();
+      var tipo = form.querySelector('[name="tipo"]').value;
+      var qtd = form.querySelector('[name="qtd"]').value;
+      var msg = "Olá, Atila! " + (nome ? "Sou " + nome + ". " : "") +
+        "Quero orçamento de pneu " + medida.value.trim() + " (" + tipo + ", " + qtd + "). Vim pelo site da Messejana Pneus.";
+      window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
     });
   })();
 </script>
